@@ -20,7 +20,7 @@ Whether you're using a desktop PC or a laptop, you can contribute your computing
 - 📊 Mining statistics
 - ⚡ Uses your PC's computing power
 - 🖥️ Easy setup and configuration
-- 🚀 Lightweight Python mining software
+- 🚀 Lightweight C++ mining software
 
 ## ⚙️ Getting Started
 
@@ -32,7 +32,8 @@ Whether you're using a desktop PC or a laptop, you can contribute your computing
 
 ## 📸 Miner in Action
 
-<img width="705" height="118" alt="Screenshot 2026-11-13 192557" src="https://github.com/user-attachments/assets/c39dc554-0f58-4b47-8ff3-793b743eee3b" />
+<img width="1040" height="47" alt="image" src="https://github.com/user-attachments/assets/5357689c-6027-4bd2-a1c4-8c492313b4e1" />
+
 
 
 ## 🎯 Project Goal
