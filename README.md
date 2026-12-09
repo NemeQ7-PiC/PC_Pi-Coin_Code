@@ -1,6 +1,6 @@
 
 
-# 🚀 PI-Coin PC Miner
+# 🚀 PI-Coin PC Miner 
 
 **Turn your PC into a PI-Coin mining machine! ⛏️**
 
